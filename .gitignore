@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.glb
+*.gltf
+*.obj
+*.stl
+prompt-3d-scene.*
+.DS_Store

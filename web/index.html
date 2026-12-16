@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prompt 3D Studio — one sentence, one scene</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div class="logo">◆</div><div><h1>Prompt 3D Studio</h1><p>One sentence. Any AI. An editable 3D scene in 3 clicks.</p></div><span class="badge">100% local · free · MIT</span></header>
+<main>
+<section class="panel controls">
+<label for="prompt">Describe your scene — French or English</label>
+<textarea id="prompt" rows="3">A blue robot next to a red house and three green trees</textarea>
+<div class="chips" id="examples"></div>
+<div class="row"><label>Detail <select id="detail"><option value="0">Low-poly</option><option value="1">Light</option><option value="2" selected>Balanced</option><option value="3">Smooth</option></select></label>
+<button id="generate" class="primary">✦ Generate scene</button></div>
+<h2>Export — connect to any app</h2>
+<div class="exports">
+<button data-format="glb">GLB</button><button data-format="gltf">glTF</button><button data-format="obj">OBJ</button>
+<button data-format="stl">STL</button><button data-format="blender">Blender script</button><button data-format="json">Scene JSON</button><button data-format="ply">PLY</button><button data-format="usda">USD (.usda)</button>
+</div>
+<p class="hint">GLB/glTF → Blender, Unity, Unreal, Godot, three.js, web &amp; AR. STL/PLY → 3D printing & scanning tools. USD → Omniverse / RealityKit pipelines. Blender script → fully editable objects and materials.</p>
+<h2>Stage</h2><div class="exports"><button id="animtoggle">⏸ Animation</button><button id="wiretoggle">Wireframe</button><button id="shot">📷 PNG snapshot</button><button id="random">🎲 Surprise me</button><button id="copyjson">Copy scene JSON</button><button id="spintoggle">Turntable</button></div>
+<p class="hint" id="envinfo">Lighting, camera and animation are exported to GLB (KHR_lights_punctual + TRS animation) and to the Blender script (lights, camera, keyframes).</p>
+<h2>Scene objects</h2><ul id="objects"></ul>
+</section>
+<section class="panel stage">
+<canvas id="view" width="1100" height="760" aria-label="3D preview. Drag to orbit, scroll to zoom."></canvas>
+<div class="stagebar"><span id="status">Ready</span><span>Drag to orbit · scroll to zoom · double-click to reset</span></div>
+</section>
+</main>
+<footer>Original procedural geometry generated on your machine. No account, no upload, no tracking. Optional open-source AI generators are documented in <code>docs/TOOLS_MAP.md</code> — always verify model-weight licences.</footer>
+<script src="app.js"></script></body></html>
