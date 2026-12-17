@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Segoe UI,Arial,sans-serif">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a8dcff"/><stop offset="1" stop-color="#e6f6ff"/>
+</linearGradient>
+<clipPath id="sceneClip"><rect x="540" y="332" width="620" height="408" rx="18"/></clipPath>
+</defs>
+<rect width="1600" height="900" fill="#0d1126"/>
+<text x="72" y="130" font-size="84" font-weight="700" fill="#ffffff">Prompt 3D Studio</text>
+<text x="72" y="185" font-size="36" fill="#bec8eb">One sentence in French or English. An editable 3D scene.</text>
+<rect x="72" y="240" width="1456" height="560" rx="22" fill="#111422" stroke="#465082" stroke-width="2"/>
+<rect x="72" y="240" width="1456" height="52" rx="22" fill="#1a1e32"/>
+<circle cx="105" cy="266" r="9" fill="#ff5f56"/><circle cx="139" cy="266" r="9" fill="#ffbd2e"/><circle cx="173" cy="266" r="9" fill="#27c93f"/>
+<text x="215" y="275" font-size="21" fill="#aab4d7" font-family="Consolas,monospace">prompt &#8594; scene &#8594; export - local, no account</text>
+
+<!-- input -->
+<rect x="110" y="332" width="340" height="408" rx="18" fill="#171c36" stroke="#465082" stroke-width="2"/>
+<text x="140" y="382" font-size="19" font-weight="700" letter-spacing="3" fill="#8fa3e8">YOU TYPE</text>
+<g font-size="31" font-weight="700" fill="#ffffff">
+<text x="140" y="445">&#8220;A blue robot</text>
+<text x="140" y="492">next to a red house</text>
+<text x="140" y="539">and three</text>
+<text x="140" y="586">green trees&#8221;</text></g>
+<text x="140" y="638" font-size="22" fill="#aab4d7">ou en fran&#231;ais, m&#234;me id&#233;e</text>
+<rect x="140" y="664" width="280" height="52" rx="26" fill="#34c77b"/>
+<text x="280" y="698" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Generate scene</text>
+
+<g stroke="#8cf0be" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M468 536 H512"/><path d="M492 514 L516 536 L492 558"/></g>
+
+<!-- scene -->
+<g clip-path="url(#sceneClip)">
+<rect x="540" y="332" width="620" height="408" fill="url(#sky)"/>
+<circle cx="1064" cy="410" r="42" fill="#ffd93b"/>
+<g fill="#ffffff" opacity="0.92">
+<ellipse cx="664" cy="408" rx="58" ry="24"/><ellipse cx="706" cy="392" rx="42" ry="22"/>
+<ellipse cx="916" cy="384" rx="48" ry="20"/><ellipse cx="950" cy="370" rx="34" ry="18"/></g>
+<ellipse cx="850" cy="800" rx="470" ry="150" fill="#57c46a"/>
+<ellipse cx="850" cy="826" rx="470" ry="140" fill="#3da855"/>
+<!-- house -->
+<g>
+<rect x="806" y="520" width="190" height="150" rx="8" fill="#fff3d6"/>
+<polygon points="786,528 901,438 1016,528" fill="#e5484d"/>
+<rect x="944" y="452" width="30" height="58" fill="#b08968"/>
+<rect x="876" y="578" width="52" height="92" rx="24" fill="#8a5a33"/>
+<circle cx="916" cy="628" r="5" fill="#ffd93b"/>
+<rect x="826" y="556" width="42" height="42" rx="6" fill="#8fd8ff" stroke="#ffffff" stroke-width="5"/>
+<rect x="940" y="556" width="42" height="42" rx="6" fill="#8fd8ff" stroke="#ffffff" stroke-width="5"/>
+</g>
+<!-- trees -->
+<g>
+<rect x="1032" y="596" width="18" height="76" rx="8" fill="#8a5a33"/>
+<circle cx="1041" cy="556" r="52" fill="#2f9e44"/><circle cx="1006" cy="584" r="36" fill="#40b957"/><circle cx="1076" cy="584" r="36" fill="#40b957"/>
+<rect x="1102" y="616" width="15" height="58" rx="7" fill="#8a5a33"/>
+<circle cx="1110" cy="584" r="40" fill="#2f9e44"/><circle cx="1082" cy="606" r="28" fill="#57c46a"/><circle cx="1138" cy="606" r="28" fill="#57c46a"/>
+<rect x="758" y="624" width="14" height="50" rx="7" fill="#8a5a33"/>
+<circle cx="765" cy="596" r="34" fill="#2f9e44"/><circle cx="742" cy="614" r="24" fill="#57c46a"/><circle cx="788" cy="614" r="24" fill="#57c46a"/>
+</g>
+<!-- robot -->
+<g>
+<rect x="636" y="626" width="24" height="46" rx="10" fill="#2b50c8"/><rect x="690" y="626" width="24" height="46" rx="10" fill="#2b50c8"/>
+<rect x="626" y="664" width="42" height="18" rx="9" fill="#1c357f"/><rect x="682" y="664" width="42" height="18" rx="9" fill="#1c357f"/>
+<rect x="622" y="540" width="106" height="98" rx="24" fill="#3b82f6"/>
+<circle cx="675" cy="582" r="17" fill="#ffd93b"/><circle cx="675" cy="582" r="8" fill="#fff3bf"/>
+<rect x="646" y="610" width="58" height="12" rx="6" fill="#bcd6ff"/>
+<path d="M626 560 Q584 596 592 640" stroke="#3b82f6" stroke-width="24" stroke-linecap="round" fill="none"/>
+<path d="M724 560 Q764 528 752 492" stroke="#3b82f6" stroke-width="24" stroke-linecap="round" fill="none"/>
+<circle cx="752" cy="486" r="16" fill="#bcd6ff"/><circle cx="593" cy="646" r="15" fill="#bcd6ff"/>
+<rect x="612" y="428" width="126" height="104" rx="30" fill="#60a5fa"/>
+<rect x="598" y="466" width="18" height="34" rx="9" fill="#2b50c8"/><rect x="734" y="466" width="18" height="34" rx="9" fill="#2b50c8"/>
+<line x1="675" y1="428" x2="675" y2="394" stroke="#2b50c8" stroke-width="8" stroke-linecap="round"/>
+<circle cx="675" cy="386" r="13" fill="#ffd93b"/>
+<circle cx="648" cy="472" r="13" fill="#ffffff"/><circle cx="702" cy="472" r="13" fill="#ffffff"/>
+<circle cx="648" cy="474" r="6" fill="#17203f"/><circle cx="702" cy="474" r="6" fill="#17203f"/>
+<path d="M650 502 Q675 520 700 502" stroke="#17203f" stroke-width="7" stroke-linecap="round" fill="none"/>
+<circle cx="628" cy="496" r="9" fill="#ffb3c1"/><circle cx="722" cy="496" r="9" fill="#ffb3c1"/>
+</g>
+</g>
+<rect x="540" y="332" width="620" height="408" rx="18" fill="none" stroke="#465082" stroke-width="2"/>
+<rect x="566" y="356" width="196" height="38" rx="19" fill="#141830" opacity="0.82"/>
+<text x="664" y="381" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">EDITABLE SCENE</text>
+
+<g stroke="#8cf0be" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M1178 536 H1222"/><path d="M1202 514 L1226 536 L1202 558"/></g>
+
+<!-- exports -->
+<text x="1252" y="382" font-size="19" font-weight="700" letter-spacing="3" fill="#8fa3e8">EXPORT</text>
+<g font-size="27" font-weight="700" fill="#141830" text-anchor="middle">
+<rect x="1252" y="406" width="238" height="68" rx="18" fill="#8cf0be"/><text x="1371" y="450">GLB / glTF</text>
+<rect x="1252" y="492" width="238" height="68" rx="18" fill="#ffd93b"/><text x="1371" y="536">OBJ</text>
+<rect x="1252" y="578" width="238" height="68" rx="18" fill="#ffb3c1"/><text x="1371" y="622">STL / PLY</text>
+<rect x="1252" y="664" width="238" height="68" rx="18" fill="#a8c8ff"/><text x="1371" y="708">Blender</text></g>
+
+<g font-size="20" font-weight="700" fill="#141830" text-anchor="middle">
+<rect x="72" y="828" width="95" height="42" rx="21" fill="#8cf0be"/><text x="119" y="856">FREE</text>
+<rect x="182" y="828" width="80" height="42" rx="21" fill="#8cf0be"/><text x="222" y="856">MIT</text>
+<rect x="277" y="828" width="120" height="42" rx="21" fill="#8cf0be"/><text x="337" y="856">FR + EN</text>
+<rect x="412" y="828" width="165" height="42" rx="21" fill="#8cf0be"/><text x="494" y="856">NO ACCOUNT</text>
+<rect x="592" y="828" width="330" height="42" rx="21" fill="#8cf0be"/><text x="757" y="856">GLB &#183; OBJ &#183; STL &#183; BLENDER</text></g>
+</svg>

@@ -6,6 +6,12 @@ Type a sentence in French or English — *“A blue robot next to a red house an
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Local first](https://img.shields.io/badge/local-first-blue) ![No account](https://img.shields.io/badge/no-account-purple)
 
+![Prompt 3D Studio: a sentence becomes an editable 3D scene with GLB, OBJ, STL and Blender exports](assets/hero.svg)
+
+**Problem:** 3D tools are powerful but slow to learn when you just need a first scene.
+**Result:** One French or English sentence becomes an original, editable local 3D scene you can export to Blender and other tools.
+**Try it:** `python3 run.py --serve`, then open <http://127.0.0.1:8765> — free, no account.
+
 ## Why
 
 Blender is extraordinary — and it takes time to learn. Prompt 3D Studio is the friendly front door: describe the scene, get clean named objects with materials, then refine in Blender, Unity, Unreal, Godot, three.js, a slicer, or any glTF/OBJ/STL tool. It does not replace a full DCC suite; it makes the first version appear in seconds, for free, offline.
